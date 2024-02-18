@@ -37,8 +37,8 @@ Objectives:
 d) This scope aligns with the overarching goal of providing a user-friendly and efficient solution for students to navigate the complexities of university course selection, consistent with the objectives outlined in higher-level specifications.
 
 
-##1.3
-    ###1.3.1 
+## 1.3 Product overview:
+    ### 1.3.1 Product perspective:
 
        a) System Interfaces:
           - "Conecta" will interface with the university's internal systems to manage the database of professors. This interface will allow 
