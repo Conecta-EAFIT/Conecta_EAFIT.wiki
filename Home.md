@@ -76,3 +76,43 @@ d) This scope aligns with the overarching goal of providing a user-friendly and 
           systems used by the university. Additionally, moderation tools will need to be provided to enforce community guidelines and ensure 
           respectful behavior on the platform, Every user must enter with their eafit mail to ensure security. Plus we are going to use Epik 
           and Eafit color palette.
+
+
+     ### 1.3.2 Product functions:
+       
+
+      1. User Registration and Authentication:
+         - Allow users (students) to create accounts or sign in using existing credentials.
+         - Implement authentication mechanisms to ensure secure access to the platform.
+
+      2. Professor Database Management:
+         - Provide administrators (university staff) with the capability to add, delete, and update professor profiles.
+         - Include features for categorizing professors based on departments, specialties, or other relevant criteria.
+
+      3. Professor Profile Viewing:
+         - Enable users to search and browse through the database of professors.
+         - Display detailed profiles for each professor, including background information, specialties, academic achievements, and courses   
+           taught.
+
+      4. Review Submission and Management:
+         - Allow registered users to submit reviews for professors they have taken courses with.
+         - Enforce constraints to ensure that each user can review a professor only once.
+         - Provide moderation tools for administrators to review and manage user-submitted reviews, including the ability to flag 
+           inappropriate content.
+
+      5. Rating System:
+         - Implement a rating system for users to evaluate professors based on teaching quality, course material, communication, and other 
+           relevant factors.
+         - Aggregate ratings to generate an overall score for each professor, facilitating comparison and decision-making for users.
+
+      6. User Interaction:
+         - Enable users to interact with professor profiles by liking, saving, or sharing them.
+         - Allow users to comment on reviews and engage in discussions about professors and courses.
+
+      7. Search and Filtering:
+         - Implement robust search functionality, allowing users to search for professors by name, department, specialty, or course.
+         - Provide filtering options to refine search results based on user preferences and criteria.
+
+
+
+
