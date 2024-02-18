@@ -114,5 +114,27 @@ d) This scope aligns with the overarching goal of providing a user-friendly and 
          - Provide filtering options to refine search results based on user preferences and criteria.
 
 
+    1.3.3 User Characteristics:
+       The intended users of Conecta Eafit are primarily students and university administrators at the University.
+
+      1. Students**:
+          - Educational Level: Varied, ranging from undergraduate to graduate students pursuing different academic disciplines.
+          - Experience: May have varying levels of experience with online platforms and rating systems.
+          - Technical Expertise: Generally proficient in basic computer skills and web browsing. Technical expertise may vary, with some 
+            students being more adept at navigating online interfaces than others.
+          - Usability Considerations: The platform should be intuitive and easy to use, catering to users with varying levels of technological 
+            proficiency. Clear navigation, straightforward interfaces, and user-friendly design elements are essential to ensure accessibility 
+            and usability for all students.
+
+      2. University Administrators:
+          - Educational Level: Typically possess higher education qualifications, including degrees and professional certifications relevant 
+            to their roles within the university administration.
+          - Experience: Have experience in managing educational systems, databases, and administrative tasks within a university setting.
+          - Technical Expertise: Proficient in using administrative tools and software systems relevant to their roles. They may have advanced 
+            technical skills related to database management and system administration.
+          - Usability Considerations: The platform should provide efficient administrative tools and functionalities tailored to the needs 
+            of university staff. Interfaces should be well-organized and facilitate smooth navigation, allowing administrators to manage 
+            professor profiles, user accounts, and platform content effectively.
+
 
 
