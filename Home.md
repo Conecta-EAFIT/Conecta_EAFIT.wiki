@@ -5,11 +5,11 @@ Welcome to the Conecta_EAFIT wiki!
 
 # 1 Introduction.
 
-1.1 purpose:
+## 1.1 purpose:
 
 The purpose of the "Conecta" project is to provide a centralized platform for university students to find and rate professors based on their teaching quality, course material, and overall learning experience. This platform aims to enhance transparency and facilitate informed decision-making for students when selecting courses and professors for their academic journey. By leveraging user-generated reviews and ratings, Conecta seeks to create a community-driven ecosystem that fosters academic excellence and helps students make the most out of their educational experience.
 
-1.2 Scope:
+## 1.2 Scope:
 
 a) The software product to be produced is named "Conecta."
 
