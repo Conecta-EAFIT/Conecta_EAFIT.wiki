@@ -1,7 +1,8 @@
 Welcome to the Conecta_EAFIT wiki!
+<img width="277" alt="image" src="https://github.com/Conecta-EAFIT/Conecta_EAFIT/assets/111206283/5ddfce96-38f6-4d39-8cad-b04cac9bb05c">
 
 
-1 Introduction.
+# 1 Introduction.
 
 1.1 purpose:
 
