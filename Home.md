@@ -35,3 +35,44 @@ Objectives:
    Build a robust community of users actively contributing to the platform through reviews and ratings.
 
 d) This scope aligns with the overarching goal of providing a user-friendly and efficient solution for students to navigate the complexities of university course selection, consistent with the objectives outlined in higher-level specifications.
+
+
+1.3
+   1.3.1 
+
+       a) System Interfaces:
+          - "Conecta" will interface with the university's internal systems to manage the database of professors. This interface will allow 
+          the university to add, delete, and modify professor information as well as handle user management functions such as banning users if 
+          necessary.
+
+       b) User Interfaces:
+          - The user interface of "Conecta" will be a web-based platform accessible to students. It will provide functionalities for signing 
+          in, browsing professors, viewing their backgrounds and specialties, and reading reviews. Additionally, there will be a feature to 
+          submit reviews, with the constraint of allowing users to review a professor only once.
+
+       c) Hardware Interfaces:
+          - As "Conecta" is a web-based Django project, it will operate on standard web servers and require typical hardware resources for 
+          hosting a website. 
+
+       d) Software Interfaces:
+          - "Conecta" will be developed using the Django framework, which will interact with the university's internal systems for managing 
+          the professor database, at first this will be simulated by a postgressql database made by us. Additionally, it may integrate with 
+          authentication systems for user sign-in.
+
+       e) Communications Interfaces:
+          - Communication interfaces for "Conecta" will primarily involve HTTP/HTTPS protocols for interaction between clients (students' web 
+          browsers) and the server hosting the "Conecta" application.
+
+       f) Memory:
+          - Memory requirements will depend on the scale of the application and the expected concurrent user load. However, typical memory 
+          resources for hosting web applications should be sufficient.
+
+       g) Operations:
+          "Conecta" will operate as a web application, requiring routine maintenance tasks such as backups, updates, and monitoring to ensure 
+           its smooth operation. 
+
+       h) Site Adaptation Requirements:
+          - "Conecta" will need to be adapted to align with EAFIT University's branding and possibly integrate with existing authentication 
+          systems used by the university. Additionally, moderation tools will need to be provided to enforce community guidelines and ensure 
+          respectful behavior on the platform, Every user must enter with their eafit mail to ensure security. Plus we are going to use Epik 
+          and Eafit color palette.
