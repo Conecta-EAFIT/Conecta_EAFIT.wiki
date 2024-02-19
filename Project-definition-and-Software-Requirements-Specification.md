@@ -165,3 +165,14 @@ __
 
 - **Accessibility**: The system must be accessible to users with disabilities, complying with web accessibility standards and providing customization options such as font size adjustments and compatibility with screen readers.
 
+#### 3.4 Performance Requirements
+
+- **Static numerical requirements**:
+  - Support about 500 devices simultaneously while running.
+  - Support approximately slightly more users than devices while running.
+  - Manage the number of teacher profiles including: their detailed information, photo, rating, comments, etc. In addition to the number of student profiles that have been registered.
+
+- **Dynamicnumerical requirements**:
+- Support as many teacher profile searches as possible at the same time without affecting performance.
+- Show in real time any change in the information of the different profiles.
+- Compatibility with most popular browsers.
