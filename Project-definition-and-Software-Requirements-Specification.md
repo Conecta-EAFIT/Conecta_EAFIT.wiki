@@ -78,3 +78,15 @@ The purpose of the "Conecta" project is to provide a centralized platform for EA
 **Requirements Consideration**: The information provided in sections A-D is considered part of the requirements for the "Conecta EAFIT" project, ensuring a comprehensive understanding of the project scope, objectives, and user needs.
 __
 ## 3. Specific requirements
+### Necessary:
+
+- **Login and registration**: Essential for controlling user access and authentication.
+- **Filter results**: Necessary to allow users to find relevant information based on their specific criteria.
+- **Access each result**: Essential to allow users to access additional details or more specific information about each result.
+### Implementation Free:
+
+- **Rate from 1 to 5 stars**: This requirement focuses on the action to be taken (rating) without specifying how the functionality should be implemented.
+- **Provide written reviews**: It states the action (providing reviews) without detailing how the reviews are collected or displayed, allowing flexibility in implementation.
+### Unambiguous:
+
+- All elements can be expressed clearly and understandably, so there is no ambiguity in their understanding.
