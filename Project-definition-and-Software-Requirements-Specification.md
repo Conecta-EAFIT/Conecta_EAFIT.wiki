@@ -173,6 +173,8 @@ __
   - Manage the number of teacher profiles including: their detailed information, photo, rating, comments, etc. In addition to the number of student profiles that have been registered.
 
 - **Dynamicnumerical requirements**:
-- Support as many teacher profile searches as possible at the same time without affecting performance.
-- Show in real time any change in the information of the different profiles.
-- Compatibility with most popular browsers.
+  - Support as many teacher profile searches as possible at the same time without affecting performance.
+  - Show in real time any change in the information of the different profiles.
+  - Compatibility with most popular browsers.
+  - The program response time must be less than three seconds.
+  - Provide error messages to the user during the interaction facilitating the understanding of the problem.
