@@ -218,3 +218,9 @@ __
 - Historical records of faculty information, such as changes in academic load, should be retained to allow for retrospective analysis and tracking of developments over time.
 
 #### 3.6 Design Contraints
+
+- Integrate a specific content management system for the presentation of teacher profiles.
+- The database that stores teachers' information must comply with data privacy regulations established by local and national legislation.
+- The system must keep records of changes in teacher information, maintaining a version history accessible for internal audits.
+- Critical system data, such as faculty profiles and student comments, must be regularly backed up in an online repository and be subject to university data retention policies.
+- The system must be compatible with the most common web browsers (Chrome, Firefox, Safari, etc.) to ensure a consistent experience for users regardless of the browser they use.
