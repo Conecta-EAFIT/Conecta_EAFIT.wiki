@@ -121,6 +121,7 @@ __
 - **Data formats**: Structured data formats (JSON, XML, CSV), textual information, graphical representations, etc.
 - **Command formats**: N/A
 - **End messages**: Success messages, error messages, confirmation messages, etc., provided to the user as necessary.
+
 #### 3.2 Functions
 
 ##### Necessary
@@ -151,4 +152,16 @@ __
 - The system must display a confirmation prompt before processing a user's order to prevent accidental purchases.
 - The system must provide real-time updates on the availability of items in the inventory when users add them to their shopping carts.
 - The system must display an error message if a user attempts to access a restricted page without proper authorization.
+
+#### 3.3 Usability Requirements
+
+- **Effectiveness**: The system must enable users to complete common tasks, such as searching and purchasing products, within a reasonable time frame and with accuracy.
+
+- **Efficiency**: The system must minimize the number of steps and actions required for users to perform key tasks, such as adding a product to the shopping cart or completing the checkout process.
+
+- **User Satisfaction**: The system must provide a pleasant and satisfying user experience, with intuitive design, clear navigation, and visually appealing elements.
+
+- **Ease of Learning**: The system must be easy for new users to learn, with self-explanatory features, help guides, and tutorials that facilitate familiarity with the platform.
+
+- **Accessibility**: The system must be accessible to users with disabilities, complying with web accessibility standards and providing customization options such as font size adjustments and compatibility with screen readers.
 
