@@ -95,15 +95,15 @@ __
 
 ##### Inputs:
 
-a) **Name of item**: User Input
-b) **Description of purpose**: Allows users to interact with the system by providing data or commands.
-c) **Source of input**: Entered or selected by the user via the user interface.
-d) **Valid range, accuracy, and/or tolerance**: Depends on the specific data being inputted; should be validated according to system requirements.
-e) **Units of measure**: Depends on the nature of the input data.
-f) **Timing**: Input is provided as needed during user interaction with the system.
-g) **Relationships to other inputs/outputs**: Inputs may trigger various system responses or actions.
-h) **Screen formats/organization**: Input fields, buttons, dropdown menus, etc., organized within the user interface.
-i) **Window formats/organization**: N/A (unless specific to the system).
-j) **Data formats**: Textual, numerical, date/time, etc., based on the type of data being inputted.
-k) **Command formats**: If applicable, commands issued by the user should follow a predefined format.
-l) **End messages**: N/A
+- a) **Name of item**: User Input
+- b) **Description of purpose**: Allows users to interact with the system by providing data or commands.
+- c) **Source of input**: Entered or selected by the user via the user interface.
+- d) **Valid range, accuracy, and/or tolerance**: Depends on the specific data being inputted; should be validated according to system requirements.
+- e) **Units of measure**: Depends on the nature of the input data.
+- f) **Timing**: Input is provided as needed during user interaction with the system.
+- g) **Relationships to other inputs/outputs**: Inputs may trigger various system responses or actions.
+- h) **Screen formats/organization**: Input fields, buttons, dropdown menus, etc., organized within the user interface.
+- i) **Window formats/organization**: N/A (unless specific to the system).
+- j) **Data formats**: Textual, numerical, date/time, etc., based on the type of data being inputted.
+- k) **Command formats**: If applicable, commands issued by the user should follow a predefined format.
+- l) **End messages**: N/A
