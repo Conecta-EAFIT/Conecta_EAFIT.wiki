@@ -52,6 +52,35 @@ The purpose of the "Conecta" project is to provide a centralized platform for EA
 - **Students**: Varied educational levels with general proficiency in web navigation and a need for intuitive platform usability.
 - **University Administrators**: Experienced in educational administration, requiring efficient management tools for platform content.
 
+#### 1.3.4 Limitations
+
+
+a) **Regulatory Policies**
+- Compliance with data protection regulations imposed by the university or local privacy laws may limit options regarding data handling, storage, and user consent mechanisms.
+
+b) **Interfaces to Other Applications**
+- Integration with existing university systems or databases could impose constraints on data formats, protocols, and security requirements, limiting options for data exchange and interoperability.
+
+c) **Control Functions**
+- Requirements for access control, authentication, and authorization mechanisms may limit options for user management, session handling, and role-based permissions.
+
+d) **Quality requirements**
+- Quality requirements related to reliability, performance, scalability, and maintainability may limit options for technology stack selection, architectural design, and development methodologies.
+
+e) **Safety and security considerations**
+- Security requirements related to user data protection, authentication mechanisms, encryption standards, and vulnerability management may limit options for technology selection, system architecture, and development practices.
+
+f) **University policies**
+- Eafit would most likely not appreciate insults and blatant disrespe.ct directed to their teacher on a public website, so there are limitations on what people can write and their actions on the platform.
+
+
+### 1.4 Definitions
+
+- **EAFIT**: EAFIT University (originally the acronym in Spanish: Escuela de Administración, Finanzas e Instituto Tecnológico, «School of Administration, Finance and Technological Institute») 
+
+- **HTTP**: Hypertext Transfer Protocol is an application protocol for distributed, collaborative, hypermedia information systems that allows users to communicate data on the World Wide Web
+
+
 ## 2. References
 
 ### A) Sample Input/Output Formats, Cost Analysis, User Surveys
