@@ -207,3 +207,14 @@ __
   - Compatibility with most popular browsers.
   - The program response time must be less than three seconds.
   - Provide error messages to the user during the interaction facilitating the understanding of the problem.
+
+#### 3.5 Logical Database Requirements
+- Information on teachers should include fields for first names, last names, academic titles, areas of specialization and contact details.
+- Student comments should capture relevant information, such as the content of the comment, the date, and the score associated with the teacher.
+- Information on the academic load of professors should be updated at least once a semester to accurately reflect their scheduling and responsibilities.
+- Administrators and academic coordinators must have full access to the database to manage and update teacher and course information.
+- Students should have read-only access to faculty and course information to obtain details relevant to their choice of courses.
+- The database should include separate entities for teachers, courses and student comments, establishing relationships to associate which teacher each comment belongs to and which course each teacher is associated with.
+- Historical records of faculty information, such as changes in academic load, should be retained to allow for retrospective analysis and tracking of developments over time.
+
+#### 3.6 Design Contraints
