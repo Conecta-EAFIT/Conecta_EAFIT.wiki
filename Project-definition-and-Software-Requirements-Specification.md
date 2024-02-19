@@ -121,3 +121,34 @@ __
 - **Data formats**: Structured data formats (JSON, XML, CSV), textual information, graphical representations, etc.
 - **Command formats**: N/A
 - **End messages**: Success messages, error messages, confirmation messages, etc., provided to the user as necessary.
+#### 3.2 Functions
+
+##### Necessary
+
+- The system must allow users to log in with a username and password to access their accounts.
+- The system must allow users to register for a new account with a unique username and a valid email address.
+- The system must allow users to rate products or services on a scale of 1 to 5 stars.
+- The system must provide an admin interface for managing products, users, and orders.
+- The system must allow users to add items to a shopping cart for later purchase.
+- The system must allow users to filter search results based on various criteria (e.g., price range, category).
+- The system must generate an order confirmation email with details of the purchase after a user completes an order.
+
+##### Implementation Free
+
+- The system must provide a search feature that allows users to find specific items without specifying the underlying search algorithm.
+- The system must support multiple languages for the user interface without affecting the underlying functionality.
+- The system must provide sorting options for search results (e.g., by price, popularity) without specifying the sorting algorithm.
+- The system must provide a recommendation feature based on user preferences without specifying the recommendation algorithm.
+- The system must support integration with third-party payment gateways without being tied to a specific payment provider.
+- The system must allow users to customize their profile settings (e.g., notification preferences) without specifying the user interface design.
+- The system must support data encryption for sensitive user information (e.g., passwords, payment details) without specifying the encryption algorithm.
+
+##### Unambiguous
+
+- The system must display an error message if the user attempts to submit a form with invalid input fields.
+- The system must generate a confirmation email with a unique verification link when a user successfully registers for a new account.
+- The system must display a success message after a user successfully submits a form with valid input fields.
+- The system must display a confirmation prompt before processing a user's order to prevent accidental purchases.
+- The system must provide real-time updates on the availability of items in the inventory when users add them to their shopping carts.
+- The system must display an error message if a user attempts to access a restricted page without proper authorization.
+
