@@ -77,3 +77,4 @@ The purpose of the "Conecta" project is to provide a centralized platform for EA
 
 **Requirements Consideration**: The information provided in sections A-D is considered part of the requirements for the "Conecta EAFIT" project, ensuring a comprehensive understanding of the project scope, objectives, and user needs.
 __
+## 3. Specific requirements
