@@ -18,8 +18,14 @@
 
 These images represent visually and concretely the idea of the project.
 ### - Home
-![MU_INICIO](https://github.com/Conecta-EAFIT/Conecta_EAFIT/assets/104115519/cf25cb8a-3536-4e7a-bfd4-854fb5c22c41)
-Lorem ipsum
+![Home](https://github.com/Conecta-EAFIT/Conecta_EAFIT/assets/104115519/764e1e2a-420b-42f4-9f00-2c9078287edf)
+- The page contains two sections, one composed of a search bar and the other composed of two option selectors, in addition to a search button. The first one is to select a career and the second one is to select a subject.
+- The user can search for a specific teacher in the search bar and can also search by using the option selectors to filter by both career and subject.
+
+### - Teacher
+![Teacher](https://github.com/Conecta-EAFIT/Conecta_EAFIT/assets/104115519/4c73d1f5-ecde-45f6-a805-69d6047d5019)
+- The page contains the same search engine as the Home page and also a button which allows you to return to the previous page. There is useful information for the user, such as a zone composed of comments, a zone for the teacher's personal information and a zone for the necessary description of the teacher. There is also a specific area for the teacher's grading system.
+- The user can search for another teacher using the search bar, browse through the different comments on the teacher, access the different links that the teacher has posted and review the necessary information that the teacher has posted. In addition, the user can return to the previous page with the arrow button.
 
 ## 3. Repository
 
