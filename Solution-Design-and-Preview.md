@@ -16,6 +16,10 @@
 
 ## 2. MockUps
 
+![MU_INICIO](https://github.com/Conecta-EAFIT/Conecta_EAFIT/assets/104115519/cf25cb8a-3536-4e7a-bfd4-854fb5c22c41)
+
+
+
 ## 3. Repository
 
 ## 4. Video
