@@ -27,7 +27,7 @@ These images represent visually and concretely the idea of the project.
 - The page contains the same search engine as the Home page and also a button which allows you to return to the previous page. There is useful information for the user, such as a zone composed of comments, a zone for the teacher's personal information and a zone for the necessary description of the teacher. There is also a specific area for the teacher's grading system.
 - The user can search for another teacher using the search bar, browse through the different comments on the teacher, access the different links that the teacher has posted and review the necessary information that the teacher has posted. In addition, the user can return to the previous page with the arrow button.
 
-## 3. Repository
+## 3. Readme File
 
 ## 4. Video
 
