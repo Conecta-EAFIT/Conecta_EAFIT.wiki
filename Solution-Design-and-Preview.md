@@ -43,11 +43,9 @@ During this time, we had some common problems while we have been developing a pr
 
 4. **Resources and Deadlines**: Time and resource constraints may affect the quality and completeness of the project.
 
-5. **Team Collaboration**: Effective coordination among team members, especially when geographically dispersed, can be challenging.
+5. **Team Collaboration**: Effective coordination among team members, especially when we are not together, can be challenging.
 
 6. **Quality and Testing**: Ensuring software quality and conducting thorough testing to identify and fix errors timely.
-
-7. **User Adoption**: Achieving user adoption and adaptation to the new platform.
 
 
 ### What should we continue to do?
