@@ -54,6 +54,7 @@ cd ConectaEAFIT
 # Install dependencies (example using npm)
 npm install
 
+```
 
 ## 4. Video
 [Link Video](https://www.youtube.com/watch?v=hb39a_dydtc)
