@@ -19,8 +19,8 @@
 These images represent visually and concretely the idea of the project.
 ### - Home
 ![Home](https://github.com/Conecta-EAFIT/Conecta_EAFIT/assets/104115519/764e1e2a-420b-42f4-9f00-2c9078287edf)
-- The page contains two sections, one composed of a search bar and the other composed of two option selectors, in addition to a search button. The first one is to select a career and the second one is to select a subject.
-- The user can search for a specific teacher in the search bar and can also search by using the option selectors to filter by both career and subject.
+2.1 The page contains two sections, one composed of a search bar and the other composed of two option selectors, in addition to a search button. The first one is to select a career and the second one is to select a subject.
+2.2 The user can search for a specific teacher in the search bar and can also search by using the option selectors to filter by both career and subject.
 
 ### - Teacher
 ![Teacher](https://github.com/Conecta-EAFIT/Conecta_EAFIT/assets/104115519/4c73d1f5-ecde-45f6-a805-69d6047d5019)
