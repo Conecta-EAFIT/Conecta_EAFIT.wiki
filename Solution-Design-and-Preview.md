@@ -27,7 +27,33 @@ These images represent visually and concretely the idea of the project.
 - The page contains the same search engine as the Home page and also a button which allows you to return to the previous page. There is useful information for the user, such as a zone composed of comments, a zone for the teacher's personal information and a zone for the necessary description of the teacher. There is also a specific area for the teacher's grading system.
 - The user can search for another teacher using the search bar, browse through the different comments on the teacher, access the different links that the teacher has posted and review the necessary information that the teacher has posted. In addition, the user can return to the previous page with the arrow button.
 
-## 3. Readme File
+# 3. Readme File
+
+## Project Name: Conecta EAFIT
+
+## Description
+Conecta EAFIT is a platform designed to bridge the gap between students and professors at EAFIT University, facilitating an efficient way to find professor profiles, availability, and course information.
+
+## Features
+- User registration and authentication.
+- Professor profiles with detailed information and availability.
+- Student reviews and ratings for professors.
+- Search functionality for finding professors by various criteria.
+
+## Installation
+
+For now, the application is not on the web, we are doing our best on it to deploy it very soon. You can download it on github!
+
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/ConectaEAFIT.git
+
+# Navigate to the project directory
+cd ConectaEAFIT
+
+# Install dependencies (example using npm)
+npm install
+
 
 ## 4. Video
 [Link Video](https://www.youtube.com/watch?v=hb39a_dydtc)
