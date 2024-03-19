@@ -50,7 +50,7 @@ During this time, we had some common problems while we have been developing a pr
 7. **User Adoption**: Achieving user adoption and adaptation to the new platform.
 
 
-## What should we continue to do?
+### What should we continue to do?
 1. We should continue implementing good practices in our code.
 2. We have to be more committed with the dedicate time weekly.
 3. Every member has to improve his skills on the assigned area or task
