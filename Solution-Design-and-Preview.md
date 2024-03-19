@@ -1,4 +1,4 @@
-# How we will do it?
+# How will we do it?
 
 ## 1. Architecture & Data
 
