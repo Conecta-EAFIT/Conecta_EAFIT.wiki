@@ -11,6 +11,9 @@ The platform has not undergone any significant changes in its deployment; it has
 
 ![Component Diagram](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/diagramas/diagrama_componentes.jpg)
 
+### 1.2.1 Update as of (April 27th, 2024):
+We have maintained the same architecture as depicted in the component diagram; however, we have reconsidered the security aspect of the application. Due to our lack of expertise in security matters, we have not implemented any additional security protection functions beyond those provided by default in Django, such as SQL injection, clickjacking, cross-site scripting, request forgery, and other harmful attacks. We would like to implement additional measures to prevent common security breaches, but due to constraints related to time, expertise, and academic workload, we have not been able to do so.
+
 ### 1.3 Data Model
 
 ![Data model](https://github.com/Conecta-EAFIT/Conecta_EAFIT/assets/104115519/c776edb6-ca31-49d0-a824-f8421a8c3919)
