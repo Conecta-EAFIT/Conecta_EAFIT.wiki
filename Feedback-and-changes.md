@@ -4,6 +4,9 @@
 
 ![Deployment Diagram](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/diagramas/diagrama_despliegue.png)
 
+### 1.1.1 Update as of April 27th, 2024:
+The platform has not undergone any significant changes in its deployment; it has been preserved due to the utilization of the most up-to-date software and hardware, which are well-suited for the type of project we are managing. A computer with an updated browser in its most proficient versions is sufficient to deploy our application, which does not require anything cumbersome or advanced.
+
 ### 1.2 Component Diagram
 
 ![Component Diagram](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/diagramas/diagrama_componentes.jpg)
