@@ -32,3 +32,4 @@ Integration and Final Testing (April 22-28) : Frontend integration with the back
 
 ### 2 Corporate Image:
 
+![Logo Fondo azul](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/Logo-fondo-azul.png)
