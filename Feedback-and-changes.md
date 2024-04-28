@@ -42,3 +42,6 @@ In conclusion, while we encountered challenges along the way, we ultimately succ
 ### 2 Corporate Image:
 
 ![](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/Logo-fondo-azul.PNG)
+![](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/logo-fondo-blanco%20(2).PNG)
+![](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/InicioConectaConLogo.PNG)
+https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/HomeConectaConLogo.PNG
