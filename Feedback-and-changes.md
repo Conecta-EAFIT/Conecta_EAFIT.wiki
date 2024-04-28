@@ -21,6 +21,14 @@ We have maintained the same architecture as depicted in the component diagram; h
 ### 1.3.1 Update as of (April 27th, 2024):
 There has been only one change. The change is the direct connection between teachers and careers. All other classes have been maintained during the development of the program. The FeedBack class in the program has not been developed for the moment as we have focused on developing a solid base since FeedBack as such needs a full Sprint.
 
+### 1.4 Weekly Meetings:
+Planning and Design (April 1-7):  Initial team meeting to establish project goals and scope, user requirements research and competitor analysis and Initial UI/UX design, wireframing, and prototyping.
+
+Frontend Development (April 8-14): Implementation of UI/UX design into HTML, CSS, and JavaScript code, integration of frontend libraries or frameworks as needed and frontend testing to ensure intuitive and functional user interface.
+
+Backend Development and Database (April 15-21): Backend development environment setup (Django), database schema design and model creation to store professors' and subjects' data and backend logic implementation to handle client requests, database access, and user authentication.
+
+Integration and Final Testing (April 22-28) : Frontend integration with the backend for full website functionality,  end-to-end testing to ensure all features work correctly and meet user requirements, performance optimization and bug resolution based on the activity made in class.
 
 ### 2 Corporate Image:
 
