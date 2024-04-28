@@ -30,6 +30,15 @@ Backend Development and Database (April 15-21): Backend development environment 
 
 Integration and Final Testing (April 22-28) : Frontend integration with the backend for full website functionality,  end-to-end testing to ensure all features work correctly and meet user requirements, performance optimization and bug resolution based on the activity made in class.
 
+### 1.5 Retrospective:
+In general terms, the project went well. We successfully achieved our goals of designing and implementing a platform for classifying and displaying data about university professors. However, we encountered some challenges during the implementation phase.
+
+One notable issue was with the implementation of user profiles. Initially, integrating user profiles into the system proved to be more complex than anticipated. We faced difficulties in ensuring seamless user authentication and personalization features. Nevertheless, through collaborative problem-solving and diligent testing, we managed to overcome these obstacles and deliver a satisfactory solution.
+
+Looking ahead, we have identified the need to enhance the security measures of the platform. While we have discussed implementing additional security features, such as encryption and two-factor authentication, we have encountered limitations due to a lack of expertise and time constraints. Despite our intentions to bolster security, these initiatives have been postponed for the time being.
+
+In conclusion, while we encountered challenges along the way, we ultimately succeeded in developing a functional and user-friendly platform for our intended purpose. Moving forward, we will continue to iterate and improve upon our work, addressing any outstanding issues and incorporating additional features as resources permit.
+
 ### 2 Corporate Image:
 
 ![Logo Fondo azul](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/Logo-fondo-azul.png)
