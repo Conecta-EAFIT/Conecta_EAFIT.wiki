@@ -41,6 +41,13 @@ In conclusion, while we encountered challenges along the way, we ultimately succ
 
 ### 2 Corporate Image:
 
+
+### Logos:
+
+
+We have decided to go with these two logos, which are the same but with a color switch, so we can use both in our project regardless of the background we want to use them on. The colors are based on EAFIT colors, and the symbol represents the unity between students and professors.
+
+
 ![](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/Logo-fondo-azul.PNG)
 ![](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/logo-fondo-blanco%20(2).PNG)
 ![](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/InicioConectaConLogo.PNG)
