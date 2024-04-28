@@ -42,13 +42,24 @@ In conclusion, while we encountered challenges along the way, we ultimately succ
 ### 2 Corporate Image:
 
 
-### Logos:
+### 2.1 Logos:
 
 
 We have decided to go with these two logos, which are the same but with a color switch, so we can use both in our project regardless of the background we want to use them on. The colors are based on EAFIT colors, and the symbol represents the unity between students and professors.
 
 
 ![](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/Logo-fondo-azul.PNG)
+
 ![](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/logo-fondo-blanco%20(2).PNG)
+
+### 2.2 Slogan:
+
+We wanted something short but that used the word "Conecta" so we went with: 
+
+## Conoce a tus profesores, conecta con tu universidad
+
+### 2.3 Proyect Changes:
+
+This is what it looks like on the proyect.
 ![](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/InicioConectaConLogo.PNG)
 ![](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/HomeConectaConLogo.PNG)
