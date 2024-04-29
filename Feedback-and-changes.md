@@ -68,6 +68,8 @@ This is what it looks like on the proyect:
 
 ![](https://github.com/Conecta-EAFIT/Conecta_EAFIT/blob/main/Logos/HomeConectaConLogo.PNG)
 
+### Backlog Updated
+https://github.com/orgs/Conecta-EAFIT/projects/2
 
 ### Video:
 https://www.youtube.com/watch?v=HAZZoF88Ld8
